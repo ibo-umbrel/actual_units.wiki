@@ -1,6 +1,11 @@
 The repository has no `CONTRIBUTING` file. The rules on this page are the ones visible in the code,
 the configuration and the history.
 
+## License
+
+The project is licensed under [GPL-3.0](https://github.com/IBO-Umbrel/actual_units/blob/main/LICENSE)
+from 1.0.1 on. Versions up to and including 0.5.0 were released under MIT.
+
 ## Workflow
 
 1. Work on a branch and open a pull request against `main`.

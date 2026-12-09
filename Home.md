@@ -34,4 +34,4 @@ full manual: how to use the extension, how it is built and why, and the rules fo
 | Current version | 1.0.1 |
 | Browsers | Chrome, Edge and other Chromium browsers; Firefox 140+ |
 | Sites with quality control | YouTube (watch pages and embeds), Patreon |
-| License | [MIT](https://github.com/IBO-Umbrel/actual_units/blob/main/LICENSE) |
+| License | [GPL-3.0](https://github.com/IBO-Umbrel/actual_units/blob/main/LICENSE) (0.5.0 and earlier: MIT) |
