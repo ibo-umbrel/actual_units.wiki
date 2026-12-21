@@ -123,14 +123,37 @@ the player stayed locked on the lower level.
 ### A picked quality wins
 
 A quality picked with the quality button is sent as `lock`, and Auto Choose's limit as `cap`. The
-lock wins, and ignores the minimum and maximum. It is kept in the content script's memory for that
-tab only, so it is gone after a reload and is never synced.
+lock wins, and ignores the minimum and maximum. Since 1.1.0 it is saved per site in
+`storage.local`, so later videos and reloads start with it. It is not synced, because the right
+pick depends on the screen, and screens differ between devices.
 
 ### The quality button
 
 The button is a custom `<actual-units-quality>` element with a closed shadow root and `all: initial`,
 so the page's CSS doesn't reach it. It stops click, pointer and key events from reaching the page,
 so clicking the menu doesn't also pause the video or trigger the site's keyboard shortcuts.
+
+## Crunchyroll: limiting the manifest
+
+### The player frame
+
+Crunchyroll's watch page only holds a frame (`static.crunchyroll.com/vilos-v2/web/vilos/player.html`);
+the video and its player are inside it. The DASH filter and the content script run in that frame,
+and the watch page gets no content script, so the frame's status is the one the popup sees.
+
+### Limiting the manifest instead of the player
+
+The player plays a DASH manifest. Removing the `Representation`s above the limit from the manifest
+works whatever player library reads it, the same way the HLS filter works for players it can't
+catch. The manifest is changed as text (`src/shared/dash.ts`), so it runs in unit tests without a
+DOM. The player's own code couldn't be checked, so the extension doesn't reach into it.
+
+### Reloading for a new pick
+
+The player doesn't fetch the manifest again once an episode is loaded, so a new limit can only
+apply to the next manifest. A pick from the quality button is saved, and the tab is reloaded so the
+pick applies at once. Changes from Auto Choose or the settings don't reload: they apply from the
+next episode, so the video is never interrupted without the user asking.
 
 ## Browsers
 

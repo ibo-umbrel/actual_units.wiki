@@ -70,7 +70,7 @@ The default maximum is 2160p (4K). On an 8K screen you need to raise the maximum
 ## A quality you pick yourself
 
 On Patreon you can pick a quality with the
-[quality button](Using-Actual-Units#the-patreon-quality-button). That choice skips all four steps:
+[quality button](Using-Actual-Units#the-quality-button). That choice skips all four steps:
 it wins over Auto Choose and the minimum and maximum limits, until you pick *Auto Choose* again or
 reload the page.
 

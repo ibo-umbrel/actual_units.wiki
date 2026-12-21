@@ -2,7 +2,7 @@
 | --- | --- |
 | **YouTube** | Sets the player's quality and keeps it there. Watch pages and embedded videos. |
 | **Patreon** | Limits the stream to what your screen can show and adds a quality button. |
-| **Crunchyroll** | On the way. |
+| **Crunchyroll** | Limits the stream to what your screen can show and adds a quality button. |
 | **Other sites** | Detects the video and shows the sensible target in the popup. |
 
 ## YouTube
@@ -26,7 +26,7 @@ and embeds.
 
 Patreon's player has no quality API, so the extension can't simply set a quality. Instead it limits
 the HLS stream the player uses, so the player can't pick a quality above the limit. It also adds a
-[quality button](Using-Actual-Units#the-patreon-quality-button) to the video.
+[quality button](Using-Actual-Units#the-quality-button) to the video.
 
 - Changing the limit (or pressing *Apply now*) takes effect on the video that is already playing,
   both up and down.
@@ -47,7 +47,18 @@ The switch for this is *Detect videos on other sites* in [Settings](Settings).
 
 ## Crunchyroll
 
-Crunchyroll support is planned. It isn't in the extension yet.
+Crunchyroll's player runs in its own frame (`static.crunchyroll.com/vilos-v2/`) and plays a DASH
+stream. The extension limits the qualities in the stream's manifest as the player loads it, so the
+player can't pick a quality above the limit, and adds the same
+[quality button](Using-Actual-Units#the-quality-button) to the video.
+
+- The limit applies when an episode starts loading. A new limit (from Settings, Auto Choose or a
+  new screen) applies from the next episode.
+- A quality picked with the quality button while an episode plays reloads the page, so the pick
+  applies at once. Crunchyroll resumes the episode from the position it last saved.
+- The limit is a ceiling, as on Patreon: the player can still pick a lower quality.
+
+The switch for this is *Control Crunchyroll quality* in [Settings](Settings).
 
 ## See also
 

@@ -8,7 +8,7 @@ full manual: how to use the extension, how it is built and why, and the rules fo
 ## User manual
 
 - [Installation](Installation) — install a release in Chrome, Edge or Firefox, or build it yourself.
-- [Using Actual Units](Using-Actual-Units) — the popup, *Apply now* and the Patreon quality button.
+- [Using Actual Units](Using-Actual-Units) — the popup, *Apply now* and the quality button on Patreon and Crunchyroll.
 - [Supported sites](Supported-Sites) — what the extension does on YouTube, Patreon and other sites.
 - [How quality is chosen](How-Quality-Is-Chosen) — the steps from screen size to the picked quality.
 - [Settings](Settings) — every option on the settings page and its default.
@@ -31,7 +31,7 @@ full manual: how to use the extension, how it is built and why, and the rules fo
 
 | | |
 | --- | --- |
-| Current version | 1.0.1 |
+| Current version | 1.1.0 |
 | Browsers | Chrome, Edge and other Chromium browsers; Firefox 140+ |
 | Sites with quality control | YouTube (watch pages and embeds), Patreon |
 | License | [GPL-3.0](https://github.com/IBO-Umbrel/actual_units/blob/main/LICENSE) (0.5.0 and earlier: MIT) |

@@ -7,13 +7,16 @@ Only your [settings](Settings): whether Auto Choose is on, whether it's on for Y
 and for other sites, the minimum and maximum quality, and debug logging. They are saved with
 `storage.sync`, so they stay the same on all your devices.
 
+The quality you pick with the quality button on Patreon or Crunchyroll is saved with
+`storage.local`, one per site. It stays in this browser and isn't synced.
+
 No browsing history, video data or personal information is saved.
 
 ## Permissions
 
 | Permission | Why |
 | --- | --- |
-| `storage` | Saves your settings. |
+| `storage` | Saves your settings and the quality you pick with the quality button. |
 | Access to all sites | Videos can be embedded on any page, so the content script runs on all sites to find them. |
 
 The extension has no other permissions. The `tabs` permission was removed in 0.3.0 because it
@@ -29,6 +32,9 @@ wasn't used.
 - **Patreon:** a script that also ships with the extension (`inpage/hls-filter.js`) runs in the page
   and removes qualities your screen can't show from the video's HLS playlist before the player
   reads it. It handles the playlist locally and doesn't send it anywhere.
+- **Crunchyroll:** a script that ships with the extension (`inpage/dash-filter.js`) runs in the
+  player's frame and removes qualities your screen can't show from the video's DASH manifest before
+  the player reads it. It handles the manifest locally and doesn't send it anywhere.
 - **Other sites:** the extension only reads the video's size to show a recommendation in the popup.
 
 The extension doesn't read, collect or send page content. It makes no network requests of its own.

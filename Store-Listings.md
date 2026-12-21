@@ -62,7 +62,9 @@ injects a small script that ships with the extension (`inpage/youtube-bridge.js`
 available quality levels and set the chosen one through the player's own API. On patreon.com a
 script that also ships with the extension (`inpage/hls-filter.js`) runs in the page and removes
 video renditions the screen can't show from the video's HLS playlist before the player reads it;
-it handles the playlist locally and does not send it anywhere. On other sites the extension only
+it handles the playlist locally and does not send it anywhere. In Crunchyroll's player frame
+another bundled script (`inpage/dash-filter.js`) does the same for the video's DASH manifest. On
+other sites the extension only
 reads the video's dimensions to show a recommendation in the popup. The extension doesn't read,
 collect or send page content. It makes no network requests of its own and sends nothing to any
 server.

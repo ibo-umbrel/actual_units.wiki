@@ -48,11 +48,11 @@ Every build first deletes the whole `dist/` folder.
 src/
   background/   service worker (install handler)
   content/      content script: pass scheduling and popup messaging (index.ts), quality menu
-    players/    one module per player type (youtube, embedded, patreon, html) behind PlayerFeature
-  inpage/       page-context scripts: YouTube player bridge, Patreon HLS playlist filter
+    players/    one module per player type (youtube, embedded, patreon, crunchyroll, html) behind PlayerFeature
+  inpage/       page-context scripts: YouTube player bridge, Patreon HLS filter, Crunchyroll DASH filter
   popup/        toolbar popup
   options/      settings page
-  shared/       tiers & quality selection, HLS playlist helpers, settings, message constants
+  shared/       tiers & quality selection, HLS and DASH helpers, settings, saved picks, message constants
   styles/       design tokens (Windows 11 / Fluent), shared by ui.css and the quality menu
   ui.css        popup and settings page components
   manifest.json Chromium manifest; version is filled in from package.json at build time

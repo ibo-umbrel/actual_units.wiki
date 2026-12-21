@@ -33,8 +33,8 @@ Auto Choose is on by default. It picks the quality as described in
 Turning it off only stops automatic quality selection:
 
 - YouTube players get their own *Auto* back.
-- Patreon streams are no longer limited.
-- The Patreon quality button, the popup status and the other features keep working.
+- Patreon and Crunchyroll streams are no longer limited.
+- The quality button on Patreon and Crunchyroll, the popup status and the other features keep working.
 
 You can turn it on or off from the popup or the settings page. Both change the same setting.
 
@@ -51,10 +51,10 @@ The extension re-checks the quality when:
 
 It only touches the player when the quality actually needs to change.
 
-## The Patreon quality button
+## The quality button
 
-Patreon's player has no quality menu, so the extension adds one. Move the pointer over a Patreon
-video and a button shows up in the top right corner of the video. It shows the current choice, for
+Patreon's and Crunchyroll's players have no quality menu the extension can use, so it adds one.
+Move the pointer over a Patreon or Crunchyroll video and a button shows up in the top right corner of the video. It shows the current choice, for
 example `Auto Choose · 1080p`, where the second part is the quality that is playing.
 
 Click it to open the list:
@@ -64,17 +64,20 @@ Click it to open the list:
 
 A quality you pick here:
 
-- applies to the playing video at once
+- applies to the playing video at once (on Crunchyroll the page reloads to apply it)
 - wins over Auto Choose and the minimum and maximum limits
-- lasts until you pick *Auto Choose* again or reload the page
-- is only kept for that tab and is not synced
+- is remembered for that site, so later videos and reloads start with it, until you pick
+  *Auto Choose* again
+- is kept for each site on its own (Patreon and Crunchyroll can have different picks)
+- is saved in this browser only and is not synced
 
 The button hides itself about 2.5 seconds after the pointer stops moving, unless the list is open or
 the button has keyboard focus. It also works with the keyboard: arrow keys move through the list and
 Escape closes it.
 
 The button only appears once the extension knows which qualities the video offers. If you turn off
-*Control Patreon quality* in Settings, the button goes away.
+*Control Patreon quality* or *Control Crunchyroll quality* in Settings, the button goes away on that
+site.
 
 ## See also
 

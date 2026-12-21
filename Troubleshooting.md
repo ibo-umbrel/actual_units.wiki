@@ -28,20 +28,22 @@ The popup couldn't reach the extension on this tab. Usually one of these:
   nearest quality step. A 1200-line screen gets 1080p. See
   [How quality is chosen](How-Quality-Is-Chosen).
 - On portrait screens the width is the limit, because videos are 16:9.
-- On Patreon the limit is a ceiling. The player still switches down on its own when your
+- On Crunchyroll a new limit applies from the next episode, or after a reload.
+- On Patreon and Crunchyroll the limit is a ceiling. The player still switches down on its own when your
   connection is slow.
 
-## The Patreon quality button doesn't show up
+## The quality button doesn't show up
 
 - Move the pointer over the video. The button hides itself after about 2.5 seconds without
   movement.
 - The button appears only once the video's qualities are known. Start the video first.
-- *Control Patreon quality* must be on in [Settings](Settings).
+- *Control Patreon quality* or *Control Crunchyroll quality* must be on in [Settings](Settings).
 
-## A quality I picked on Patreon went away
+## A quality I picked keeps coming back
 
-That's expected after a page reload. A quality picked with the quality button lasts until you
-pick *Auto Choose* again or reload the page.
+That's on purpose since 1.1.0. A quality picked with the quality button is remembered for that site
+in this browser, until you pick *Auto Choose* again. On Crunchyroll, picking a quality while an
+episode plays reloads the page to apply it.
 
 ## Videos on other sites don't change quality
 
